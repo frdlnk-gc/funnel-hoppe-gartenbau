@@ -1,155 +1,153 @@
 {
- "firma": "Hoppe Garten- und Landschaftsbau",
- "firma_genitiv": "von Hoppe Garten- und Landschaftsbau",
- "stelle": "Vorarbeiter Grünflächenpflege (m/w/d)",
- "ort": "Minden",
- "plz": "32425",
- "branche": "galabau",
- "stelle_id": 1481,
- "farbe_primary": "#3B5F30",
- "farbe_secondary": "#A48356",
- "region_badge": "Minden & Umgebung",
- "benefit_top": "Tariflohn oder mehr & 30 Tage Urlaub",
- "benefits": [
-  "Unbefristeter, krisensicherer Arbeitsplatz in Vollzeit",
-  "Bezahlung nach Tariflohn oder mehr",
-  "30 Tage Urlaub",
-  "Betriebliche Krankenversicherung nach der Probezeit zu 100 % bezahlt",
-  "30 % Zuschuss zur betrieblichen Altersvorsorge & vermögenswirksame Leistungen",
-  "Moderner Maschinenpark, Firmenhandy & digitale Zeiterfassung",
-  "Jobrad-Leasing & Gesundheitsangebote",
-  "Familiäres Team, flache Hierarchien & strukturierte Abläufe",
-  "Mitarbeiter-Events & regelmäßige Firmenfeiern"
- ],
- "aufgaben": [
-  "Du wickelst anspruchsvolle Pflegeaufträge im Privat- und Gewerbebereich eigenverantwortlich ab und betreust sie",
-  "Du führst und leitest ein Team von bis zu 5 Mitarbeitern fachlich an und koordinierst die täglichen Abläufe auf der Baustelle",
-  "Du führst alle Pflegearbeiten fachgerecht aus: Gehölz- und Heckenschnitt, Rasenpflege, Wildkrautbeseitigung und Pflastersäuberung",
-  "Du gehst eigenverantwortlich und pfleglich mit unserem modernen Fuhrpark, Maschinen und Pflegegeräten um",
-  "Du bist kompetenter Ansprechpartner und vertrittst unseren Betrieb direkt vor Ort bei unseren Kunden"
- ],
- "anforderung": "Du hast eine abgeschlossene Berufsausbildung im grünen Bereich (z. B. Gärtner Fachrichtung GaLaBau) und/oder mehrjährige fundierte Berufserfahrung in der Grünflächenpflege. Erste Erfahrung in der Baustellenleitung bzw. Teamführung ist von Vorteil, alternativ hast du den Willen, jetzt den nächsten Schritt zu gehen. Du bist zuverlässig, hast Führungsqualität, Organisationstalent und echte Freude an der handwerklichen Arbeit im Freien, trittst freundlich und kundenorientiert auf und hast den Führerschein Klasse B (idealerweise BE).",
- "fachrichtungen_frage": "Was ist dein beruflicher Hintergrund?",
- "fachrichtungen": [
-  {
-   "label": "Gärtner GaLaBau",
-   "icon": "🌿",
-   "qualifikationen": [
-    {
-     "label": "Erfahrung als Vorarbeiter / Teamführung",
-     "icon": "🏅"
-    },
-    {
-     "label": "Fachkraft, bereit für den nächsten Schritt",
-     "icon": "📈"
-    },
-    {
-     "label": "Gerade ausgelernt",
-     "icon": "🌱"
-    }
-   ]
-  },
-  {
-   "label": "Anderer grüner Beruf",
-   "icon": "🌱",
-   "qualifikationen": [
-    {
-     "label": "Erfahrung als Vorarbeiter / Teamführung",
-     "icon": "🏅"
-    },
-    {
-     "label": "Fachkraft, bereit für den nächsten Schritt",
-     "icon": "📈"
-    },
-    {
-     "label": "Gerade ausgelernt",
-     "icon": "🌱"
-    }
-   ]
-  },
-  {
-   "label": "Erfahrung Grünflächenpflege ohne Ausbildung",
-   "icon": "💪",
-   "qualifikationen": [
-    {
-     "label": "Mehr als 5 Jahre Praxis",
-     "icon": "💪"
-    },
-    {
-     "label": "2–5 Jahre Praxis",
-     "icon": "📈"
-    },
-    {
-     "label": "Unter 2 Jahre Praxis",
-     "icon": "🌱"
-    }
-   ]
-  },
-  {
-   "label": "Anderer Bereich",
-   "icon": "🔄",
-   "qualifikationen": [
-    {
-     "label": "Ausbildung in anderem Beruf",
-     "icon": "📘"
-    },
-    {
-     "label": "Erfahren ohne Ausbildung",
-     "icon": "💪"
-    },
-    {
-     "label": "Noch keine Berufserfahrung",
-     "icon": "🎒"
-    }
-   ]
-  }
- ],
- "fuehrerschein_optionen": [
-  {
-   "label": "Ja, Klasse B",
-   "icon": "🚗"
-  },
-  {
-   "label": "Ja, B und BE",
-   "icon": "🚚"
-  },
-  {
-   "label": "Nein",
-   "icon": "❌"
-  }
- ],
- "ueber": {
-  "fakten": [
-   {
-    "zahl": "40+",
-    "label": "Jahre"
-   },
-   {
-    "zahl": "35",
-    "label": "Mitarbeitende"
-   }
+  "firma": "Hoppe Garten- und Landschaftsbau",
+  "firma_genitiv": "von Hoppe Garten- und Landschaftsbau",
+  "stelle": "Vorarbeiter Grünflächenpflege (m/w/d)",
+  "ort": "Minden",
+  "plz": "32425",
+  "branche": "galabau",
+  "stelle_id": 1481,
+  "farbe_primary": "#3B5F30",
+  "farbe_secondary": "#A48356",
+  "region_badge": "Minden & Umgebung",
+  "benefit_top": "Tariflohn oder mehr & 30 Tage Urlaub",
+  "benefits": [
+    "Unbefristeter, krisensicherer Arbeitsplatz in Vollzeit",
+    "Bezahlung nach Tariflohn oder mehr",
+    "30 Tage Urlaub",
+    "Betriebliche Krankenversicherung nach der Probezeit zu 100 % bezahlt",
+    "30 % Zuschuss zur betrieblichen Altersvorsorge & vermögenswirksame Leistungen",
+    "Moderner Maschinenpark, Firmenhandy & digitale Zeiterfassung",
+    "Jobrad-Leasing & Gesundheitsangebote",
+    "Familiäres Team, flache Hierarchien & strukturierte Abläufe",
+    "Mitarbeiter-Events & regelmäßige Firmenfeiern"
   ],
-  "text": "Hoppe Garten- und Landschaftsbau aus Minden ist ein familiengeführtes Fachunternehmen und steht seit über 40 Jahren für Verlässlichkeit und Qualität in Ostwestfalen und dem angrenzenden Niedersachsen. Das Team betreut anspruchsvolle Privat- und Gewerbekunden mit modernstem Maschinenpark."
- },
- "kunde_tab": "145 Hoppe Gartenbau",
- "quelle": "https://hoppe-gartenbau.green-careers.de",
- "logo": "logo.png",
- "hero_bild": "img/f02-fuhrpark.jpg",
- "bilder": [
-  "img/f01-mitarbeiter-transporter.jpg",
-  "img/f04-garten-kugelbaeume.jpg",
-  "img/f03-transporter-team.jpg",
-  "img/f09-garten-trittplatten.jpg",
-  "img/f11-teich-kiesbeet.jpg",
-  "img/f14-allium-garten.jpg",
-  "img/f13-terrasse.jpg",
-  "img/f05-firmenfahnen.jpg"
- ],
- "karte": {
-  "bild": "img/karte.jpg",
-  "label": "Minden (32425)"
- },
- "meta_geo": [
-  "Zum Hüben 16, 32425 Minden"
- ]
+  "aufgaben": [
+    "Du wickelst anspruchsvolle Pflegeaufträge im Privat- und Gewerbebereich eigenverantwortlich ab und betreust sie",
+    "Du führst und leitest ein Team von bis zu 5 Mitarbeitern fachlich an und koordinierst die täglichen Abläufe auf der Baustelle",
+    "Du führst alle Pflegearbeiten fachgerecht aus: Gehölz- und Heckenschnitt, Rasenpflege, Wildkrautbeseitigung und Pflastersäuberung",
+    "Du gehst eigenverantwortlich und pfleglich mit unserem modernen Fuhrpark, Maschinen und Pflegegeräten um",
+    "Du bist kompetenter Ansprechpartner und vertrittst unseren Betrieb direkt vor Ort bei unseren Kunden"
+  ],
+  "anforderung": "Du hast eine abgeschlossene Berufsausbildung im grünen Bereich (z. B. Gärtner Fachrichtung GaLaBau) und/oder mehrjährige fundierte Berufserfahrung in der Grünflächenpflege. Erste Erfahrung in der Baustellenleitung bzw. Teamführung ist von Vorteil, alternativ hast du den Willen, jetzt den nächsten Schritt zu gehen. Du bist zuverlässig, hast Führungsqualität, Organisationstalent und echte Freude an der handwerklichen Arbeit im Freien, trittst freundlich und kundenorientiert auf und hast den Führerschein Klasse B (idealerweise BE).",
+  "fachrichtungen_frage": "Was ist dein beruflicher Hintergrund?",
+  "fachrichtungen": [
+    {
+      "label": "Gärtner GaLaBau",
+      "icon": "🌿",
+      "qualifikationen": [
+        {
+          "label": "Erfahrung als Vorarbeiter / Teamführung",
+          "icon": "🏅"
+        },
+        {
+          "label": "Fachkraft, bereit für den nächsten Schritt",
+          "icon": "📈"
+        },
+        {
+          "label": "Gerade ausgelernt",
+          "icon": "🌱"
+        }
+      ]
+    },
+    {
+      "label": "Anderer grüner Beruf",
+      "icon": "🌱",
+      "qualifikationen": [
+        {
+          "label": "Erfahrung als Vorarbeiter / Teamführung",
+          "icon": "🏅"
+        },
+        {
+          "label": "Fachkraft, bereit für den nächsten Schritt",
+          "icon": "📈"
+        },
+        {
+          "label": "Gerade ausgelernt",
+          "icon": "🌱"
+        }
+      ]
+    },
+    {
+      "label": "Erfahrung Grünflächenpflege ohne Ausbildung",
+      "icon": "💪",
+      "qualifikationen": [
+        {
+          "label": "Mehr als 5 Jahre Praxis",
+          "icon": "💪"
+        },
+        {
+          "label": "2–5 Jahre Praxis",
+          "icon": "📈"
+        },
+        {
+          "label": "Unter 2 Jahre Praxis",
+          "icon": "🌱"
+        }
+      ]
+    },
+    {
+      "label": "Anderer Bereich",
+      "icon": "🔄",
+      "qualifikationen": [
+        {
+          "label": "Ausbildung in anderem Beruf",
+          "icon": "📘"
+        },
+        {
+          "label": "Erfahren ohne Ausbildung",
+          "icon": "💪"
+        },
+        {
+          "label": "Noch keine Berufserfahrung",
+          "icon": "🎒"
+        }
+      ]
+    }
+  ],
+  "fuehrerschein_optionen": [
+    {
+      "label": "Ja, Klasse B",
+      "icon": "🚗"
+    },
+    {
+      "label": "Ja, B und BE",
+      "icon": "🚚"
+    },
+    {
+      "label": "Nein",
+      "icon": "❌"
+    }
+  ],
+  "ueber": {
+    "fakten": [
+      {
+        "zahl": "40+",
+        "label": "Jahre"
+      },
+      {
+        "zahl": "35",
+        "label": "Mitarbeitende"
+      }
+    ],
+    "text": "Hoppe Garten- und Landschaftsbau aus Minden ist ein familiengeführtes Fachunternehmen und steht seit über 40 Jahren für Verlässlichkeit und Qualität in Ostwestfalen und dem angrenzenden Niedersachsen. Das Team betreut anspruchsvolle Privat- und Gewerbekunden mit modernstem Maschinenpark."
+  },
+  "kunde_tab": "145 Hoppe Gartenbau",
+  "quelle": "https://hoppe-gartenbau.green-careers.de",
+  "logo": "logo.png",
+  "hero_bild": "img/f02-fuhrpark.jpg",
+  "bilder": [
+    "img/f01-mitarbeiter-transporter.jpg",
+    "img/f04-garten-kugelbaeume.jpg",
+    "img/f03-transporter-team.jpg",
+    "img/f07-maschine.jpg",
+    "img/f08-beachflag.jpg",
+    "img/f05-firmenfahnen.jpg"
+  ],
+  "karte": {
+    "bild": "img/karte.jpg",
+    "label": "Minden (32425)"
+  },
+  "meta_geo": [
+    "Zum Hüben 16, 32425 Minden"
+  ]
 }
