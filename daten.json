@@ -19,16 +19,16 @@
     "Moderner Maschinenpark, Firmenhandy & digitale Zeiterfassung",
     "Jobrad-Leasing & Gesundheitsangebote",
     "Familiäres Team, flache Hierarchien & strukturierte Abläufe",
-    "Mitarbeiter-Events & regelmäßige Firmenfeiern"
+    "Team-Events & regelmäßige Firmenfeiern"
   ],
   "aufgaben": [
     "Du wickelst anspruchsvolle Pflegeaufträge im Privat- und Gewerbebereich eigenverantwortlich ab und betreust sie",
-    "Du führst und leitest ein Team von bis zu 5 Mitarbeitern fachlich an und koordinierst die täglichen Abläufe auf der Baustelle",
+    "Du führst und leitest ein Team von bis zu 5 Mitarbeitenden fachlich an und koordinierst die täglichen Abläufe auf der Baustelle",
     "Du führst alle Pflegearbeiten fachgerecht aus: Gehölz- und Heckenschnitt, Rasenpflege, Wildkrautbeseitigung und Pflastersäuberung",
     "Du gehst eigenverantwortlich und pfleglich mit unserem modernen Fuhrpark, Maschinen und Pflegegeräten um",
-    "Du bist kompetenter Ansprechpartner und vertrittst unseren Betrieb direkt vor Ort bei unseren Kunden"
+    "Du bist kompetenter Ansprechpartner (m/w/d) und vertrittst unseren Betrieb direkt vor Ort bei unseren Kunden"
   ],
-  "anforderung": "Du hast eine abgeschlossene Berufsausbildung im grünen Bereich (z. B. Gärtner Fachrichtung GaLaBau) und/oder mehrjährige fundierte Berufserfahrung in der Grünflächenpflege. Erste Erfahrung in der Baustellenleitung bzw. Teamführung ist von Vorteil, alternativ hast du den Willen, jetzt den nächsten Schritt zu gehen. Du bist zuverlässig, hast Führungsqualität, Organisationstalent und echte Freude an der handwerklichen Arbeit im Freien, trittst freundlich und kundenorientiert auf und hast den Führerschein Klasse B (idealerweise BE).",
+  "anforderung": "Du hast eine abgeschlossene Berufsausbildung im grünen Bereich (z. B. Gärtner (m/w/d) Fachrichtung GaLaBau) und/oder mehrjährige fundierte Berufserfahrung in der Grünflächenpflege. Erste Erfahrung in der Baustellenleitung bzw. Teamführung ist von Vorteil, alternativ hast du den Willen, jetzt den nächsten Schritt zu gehen. Du bist zuverlässig, hast Führungsqualität, Organisationstalent und echte Freude an der handwerklichen Arbeit im Freien, trittst freundlich und kundenorientiert auf und hast den Führerschein Klasse B (idealerweise BE).",
   "fachrichtungen_frage": "Was ist dein beruflicher Hintergrund?",
   "fachrichtungen": [
     {
@@ -37,7 +37,8 @@
       "qualifikationen": [
         {
           "label": "Erfahrung als Vorarbeiter / Teamführung",
-          "icon": "🏅"
+          "icon": "🏅",
+          "anzeige": "Erfahrung als Vorarbeiter (m/w/d) / Teamführung"
         },
         {
           "label": "Fachkraft, bereit für den nächsten Schritt",
@@ -47,7 +48,8 @@
           "label": "Gerade ausgelernt",
           "icon": "🌱"
         }
-      ]
+      ],
+      "anzeige": "Gärtner GaLaBau (m/w/d)"
     },
     {
       "label": "Anderer grüner Beruf",
@@ -55,7 +57,8 @@
       "qualifikationen": [
         {
           "label": "Erfahrung als Vorarbeiter / Teamführung",
-          "icon": "🏅"
+          "icon": "🏅",
+          "anzeige": "Erfahrung als Vorarbeiter (m/w/d) / Teamführung"
         },
         {
           "label": "Fachkraft, bereit für den nächsten Schritt",
